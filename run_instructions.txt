@@ -1,0 +1,7 @@
+1. Ensure Java JDK and sqlite3 are installed.
+2. Create DB: sqlite3 atm_advanced.db < sql/schema.sql
+3. Compile GUI:
+   javac -d out -cp ".:sqlite-jdbc.jar" GUI/src/com/atm/model/*.java GUI/src/com/atm/dao/*.java GUI/src/com/atm/threads/*.java GUI/src/com/atm/gui/*.java
+4. Run GUI:
+   java -cp out:sqlite-jdbc.jar com.atm.gui.ATMGui
+5. For WebApp: deploy to Tomcat, ensure sqlite-jdbc.jar in WEB-INF/lib, place JSPs and compiled classes accordingly.
