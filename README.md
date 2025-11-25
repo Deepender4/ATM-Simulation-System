@@ -1,5 +1,4 @@
 # ATM-Simulation-System
-Java GUI + Web ATM Simulation (SQLite, JDBC, OOP, Multithreading)
 ATM-Simulation-System/
 ├── GUI/
 │   ├── src/
